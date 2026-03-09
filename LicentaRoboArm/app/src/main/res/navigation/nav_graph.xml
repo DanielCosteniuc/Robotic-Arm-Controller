@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_control">
+
+    <fragment
+        android:id="@+id/nav_control"
+        android:name="com.example.l1.ui.control.ControlFragment"
+        android:label="Control"
+        tools:layout="@layout/fragment_control" />
+    <fragment
+        android:id="@+id/nav_sequences"
+        android:name="com.example.l1.ui.sequences.SequencesFragment"
+        android:label="Secvențe"
+        tools:layout="@layout/fragment_sequences" />
+    <fragment
+        android:id="@+id/nav_stats"
+        android:name="com.example.l1.ui.stats.StatsFragment"
+        android:label="Statistici"
+        tools:layout="@layout/fragment_stats" />
+</navigation>
